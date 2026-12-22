@@ -2,32 +2,134 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyek UAS SDGs</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyek UAS SDGs</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f4;
+    color: #26352b;
+}
+
+header {
+    background: #16834a;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background: #116b3c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    color: #16834a;
+}
+
+footer {
+    background: #116b3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+}
+</style>
 </head>
 
 <body>
 
+<header>
     <h1>PROYEK UAS SDGs</h1>
+    <p>Analisis Sentimen Ulasan Pelanggan</p>
+    <p>Racotta Coffee Space Tulungagung</p>
+</header>
 
-    <h2>Analisis Sentimen Ulasan Pelanggan</h2>
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#penelitian">Penelitian</a>
+</nav>
 
-    <h3>Racotta Coffee Space Tulungagung</h3>
+<div class="container">
 
-    <p>
-        Website ini dibuat sebagai media penyajian
-        hasil penelitian mengenai ulasan pelanggan
-        Racotta Coffee Space Tulungagung.
-    </p>
+    <section class="card" id="tentang">
+        <h2>Tentang Proyek</h2>
+        <p>
+        Proyek ini membahas analisis ulasan pelanggan
+        Racotta Coffee Space Tulungagung menggunakan
+        pendekatan analisis sentimen dan pengelompokan aspek.
+        </p>
+    </section>
 
-    <h2>Tujuan Penelitian</h2>
+    <section class="card" id="tujuan">
+        <h2>Tujuan Penelitian</h2>
+        <p>
+        Mengetahui pengalaman dan kepuasan pelanggan
+        berdasarkan ulasan yang diberikan.
+        </p>
+    </section>
 
-    <p>
-        Menganalisis ulasan pelanggan untuk mengetahui
-        pengalaman, kepuasan, serta aspek pelayanan
-        yang menjadi perhatian pelanggan.
-    </p>
+    <section class="card" id="penelitian">
+        <h2>Hasil Penelitian</h2>
+        <p>
+        Hasil analisis akan ditampilkan pada bagian ini.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>Website Proyek UAS SDGs</p>
+    <p>Racotta Coffee Space Tulungagung</p>
+</footer>
 
 </body>
 </html>
